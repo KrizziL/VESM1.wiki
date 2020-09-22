@@ -1,4 +1,4 @@
-Logo Fyrir Kassa.
+Logo Fyrir Kassa. Þetta logo gerði ég á Inkscape og fannst mér vera flott.
 
 
 
