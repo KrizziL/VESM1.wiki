@@ -1,0 +1,1 @@
+Í Verkefni 6 eigum við að leysa allskonar verkefni eins og að finnna útreikninga og hlutföll, hanna talíu og hanna tannhjól.
